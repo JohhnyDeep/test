@@ -2,7 +2,7 @@
 
 - Module: Applied AI
 - Teachers: Matthias Blomme, Dimitri Casier
-- Date: 02/04/2026, 14u00 - 16u30
+- Date: 29/05/2026, 13u30 - 16u00
 
 ## Rules
 
